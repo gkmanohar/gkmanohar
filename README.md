@@ -1,10 +1,10 @@
 <a href="https://gkmanohar.netlify.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" /><img src="assets/hero.svg" width="100%" alt="Manohar. I build software that remembers decisions, maps code and guards systems. Full-stack developer working in Python, Django, FastAPI and Next.js." /></picture></a>
 
 <p align="center">
-  <a href="https://gkmanohar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0F2A3A?style=for-the-badge&logo=netlify&logoColor=F4B43A" alt="Portfolio" /></a>
-  <a href="mailto:manoharkinggkone@gmail.com"><img src="https://img.shields.io/badge/Email-0F2A3A?style=for-the-badge&logo=gmail&logoColor=F4B43A" alt="Email" /></a>
-  <a href="https://www.instagram.com/gk_manohar_/"><img src="https://img.shields.io/badge/Instagram-0F2A3A?style=for-the-badge&logo=instagram&logoColor=F4B43A" alt="Instagram" /></a>
-  <a href="https://youtu.be/Fwr81ZF-FGs"><img src="https://img.shields.io/badge/Watch_the_Hindsight_demo-0F2A3A?style=for-the-badge&logo=youtube&logoColor=F4B43A" alt="Watch the Hindsight Board demo" /></a>
+  <a href="https://gkmanohar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0B1C35?style=for-the-badge&logo=netlify&logoColor=F6C25B" alt="Portfolio" /></a>
+  <a href="mailto:manoharkinggkone@gmail.com"><img src="https://img.shields.io/badge/Email-0B1C35?style=for-the-badge&logo=gmail&logoColor=F6C25B" alt="Email" /></a>
+  <a href="https://www.instagram.com/gk_manohar_/"><img src="https://img.shields.io/badge/Instagram-0B1C35?style=for-the-badge&logo=instagram&logoColor=F6C25B" alt="Instagram" /></a>
+  <a href="https://youtu.be/Fwr81ZF-FGs"><img src="https://img.shields.io/badge/Watch_the_Hindsight_demo-0B1C35?style=for-the-badge&logo=youtube&logoColor=F6C25B" alt="Watch the Hindsight Board demo" /></a>
 </p>
 
 ## Projects
@@ -23,15 +23,15 @@ Also on the map: [ManoharCart](https://github.com/gkmanohar/ecommerce), a Django
 ## Activity
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=EEF4F2&title_color=9C6500&text_color=0F2A3A&icon_color=1D7464&border_color=C5D8D5&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=0F2A3A&title_color=F4B43A&text_color=EEF3EF&icon_color=8FDCC8&border_color=1F4757&hide_border=true&border_radius=18" alt="GitHub stats" /></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=EEF4F2&title_color=9C6500&text_color=0F2A3A&icon_color=1D7464&border_color=C5D8D5&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=0F2A3A&title_color=F4B43A&text_color=EEF3EF&icon_color=8FDCC8&border_color=1F4757&hide_border=true&border_radius=18" alt="Top languages" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=F3F5FB&title_color=9C6500&text_color=0F2A3A&icon_color=1D7464&border_color=C5D8D5&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=0B1C35&title_color=F6C25B&text_color=EEF3EF&icon_color=8FE3D0&border_color=27405E&hide_border=true&border_radius=18" alt="GitHub stats" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=F3F5FB&title_color=9C6500&text_color=0F2A3A&icon_color=1D7464&border_color=C5D8D5&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=0B1C35&title_color=F6C25B&text_color=EEF3EF&icon_color=8FE3D0&border_color=27405E&hide_border=true&border_radius=18" alt="Top languages" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=gkmanohar&background=EEF4F2&border=C5D8D5&stroke=C5D8D5&ring=9C6500&fire=9C6500&currStreakNum=0F2A3A&sideNums=0F2A3A&currStreakLabel=9C6500&sideLabels=1D7464&dates=4A6470&hide_border=true&border_radius=18" /><img src="https://streak-stats.demolab.com?user=gkmanohar&background=0F2A3A&border=1F4757&stroke=1F4757&ring=F4B43A&fire=F4B43A&currStreakNum=EEF3EF&sideNums=EEF3EF&currStreakLabel=F4B43A&sideLabels=8FDCC8&dates=9DB4BC&hide_border=true&border_radius=18" alt="Contribution streak" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=gkmanohar&background=F3F5FB&border=C5D8D5&stroke=C5D8D5&ring=9C6500&fire=9C6500&currStreakNum=0F2A3A&sideNums=0F2A3A&currStreakLabel=9C6500&sideLabels=1D7464&dates=4A6470&hide_border=true&border_radius=18" /><img src="https://streak-stats.demolab.com?user=gkmanohar&background=0B1C35&border=27405E&stroke=27405E&ring=F6C25B&fire=F6C25B&currStreakNum=EEF3EF&sideNums=EEF3EF&currStreakLabel=F6C25B&sideLabels=8FDCC8&dates=9DB4BC&hide_border=true&border_radius=18" alt="Contribution streak" /></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=EEF4F2&color=0F2A3A&line=9C6500&point=1D7464&area=true&area_color=9C6500&hide_border=true&radius=18" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=0F2A3A&color=EEF3EF&line=F4B43A&point=8FDCC8&area=true&area_color=F4B43A&hide_border=true&radius=18" alt="Contribution graph for the last month" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=F3F5FB&color=0F2A3A&line=9C6500&point=1D7464&area=true&area_color=9C6500&hide_border=true&radius=18" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=0B1C35&color=EEF3EF&line=F6C25B&point=8FDCC8&area=true&area_color=F6C25B&hide_border=true&radius=18" alt="Contribution graph for the last month" /></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gkmanohar/gkmanohar/output/snake-light.svg" /><img width="100%" src="https://raw.githubusercontent.com/gkmanohar/gkmanohar/output/snake.svg" alt="A snake eating my contribution grid" /></picture>
 
