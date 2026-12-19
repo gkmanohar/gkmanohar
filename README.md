@@ -8,6 +8,7 @@
 
 <p>
   <a href="https://github.com/gkmanohar?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://gkmanohar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
   <a href="https://youtu.be/Fwr81ZF-FGs"><img src="https://img.shields.io/badge/Demo-Hindsight_Board-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 </p>
 
@@ -108,10 +109,9 @@ A Django e-commerce site with search, filters, cart, checkout and a custom produ
 
 ### 🤝 Let's connect
 
-<!-- Replace the # links with your own profiles, or delete the badges you don't use -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://gkmanohar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+<a href="mailto:manoharkinggkone@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.instagram.com/gk_manohar_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=gkmanohar&color=58A6FF&style=flat-square&label=Profile+views" />
 
