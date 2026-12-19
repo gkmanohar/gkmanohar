@@ -1,10 +1,10 @@
 <a href="https://gkmanohar.netlify.app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" /><img src="assets/hero.svg" width="100%" alt="Manohar. I build software that remembers decisions, maps code and guards systems. Full-stack developer working in Python, Django, FastAPI and Next.js." /></picture></a>
 
 <p align="center">
-  <a href="https://gkmanohar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0B1C35?style=for-the-badge&logo=netlify&logoColor=F6C25B" alt="Portfolio" /></a>
-  <a href="mailto:manoharkinggkone@gmail.com"><img src="https://img.shields.io/badge/Email-0B1C35?style=for-the-badge&logo=gmail&logoColor=F6C25B" alt="Email" /></a>
-  <a href="https://www.instagram.com/gk_manohar_/"><img src="https://img.shields.io/badge/Instagram-0B1C35?style=for-the-badge&logo=instagram&logoColor=F6C25B" alt="Instagram" /></a>
-  <a href="https://youtu.be/Fwr81ZF-FGs"><img src="https://img.shields.io/badge/Watch_the_Hindsight_demo-0B1C35?style=for-the-badge&logo=youtube&logoColor=F6C25B" alt="Watch the Hindsight Board demo" /></a>
+  <a href="https://gkmanohar.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:manoharkinggkone@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/gk_manohar_/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://youtu.be/Fwr81ZF-FGs"><img src="https://img.shields.io/badge/Watch_the_Hindsight_demo-000000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the Hindsight Board demo" /></a>
 </p>
 
 ## Projects
@@ -23,18 +23,18 @@ Also on the map: [ManoharCart](https://github.com/gkmanohar/ecommerce), a Django
 ## Activity
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=F3F5FB&title_color=9C6500&text_color=0F2A3A&icon_color=1D7464&border_color=C5D8D5&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=0B1C35&title_color=F6C25B&text_color=EEF3EF&icon_color=8FE3D0&border_color=27405E&hide_border=true&border_radius=18" alt="GitHub stats" /></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=F3F5FB&title_color=9C6500&text_color=0F2A3A&icon_color=1D7464&border_color=C5D8D5&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=0B1C35&title_color=F6C25B&text_color=EEF3EF&icon_color=8FE3D0&border_color=27405E&hide_border=true&border_radius=18" alt="Top languages" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=F5F5F7&title_color=1D1D1F&text_color=6E6E73&icon_color=0071E3&border_color=E5E5EA&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api?username=gkmanohar&show_icons=true&count_private=true&include_all_commits=true&bg_color=000000&title_color=F5F5F7&text_color=A1A1A6&icon_color=2997FF&border_color=2C2C2E&hide_border=true&border_radius=18" alt="GitHub stats" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=F5F5F7&title_color=1D1D1F&text_color=6E6E73&icon_color=0071E3&border_color=E5E5EA&hide_border=true&border_radius=18" /><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gkmanohar&layout=compact&langs_count=8&bg_color=000000&title_color=F5F5F7&text_color=A1A1A6&icon_color=2997FF&border_color=2C2C2E&hide_border=true&border_radius=18" alt="Top languages" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=gkmanohar&background=F3F5FB&border=C5D8D5&stroke=C5D8D5&ring=9C6500&fire=9C6500&currStreakNum=0F2A3A&sideNums=0F2A3A&currStreakLabel=9C6500&sideLabels=1D7464&dates=4A6470&hide_border=true&border_radius=18" /><img src="https://streak-stats.demolab.com?user=gkmanohar&background=0B1C35&border=27405E&stroke=27405E&ring=F6C25B&fire=F6C25B&currStreakNum=EEF3EF&sideNums=EEF3EF&currStreakLabel=F6C25B&sideLabels=8FDCC8&dates=9DB4BC&hide_border=true&border_radius=18" alt="Contribution streak" /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=gkmanohar&background=F5F5F7&border=E5E5EA&stroke=E5E5EA&ring=0071E3&fire=0071E3&currStreakNum=1D1D1F&sideNums=1D1D1F&currStreakLabel=0071E3&sideLabels=6E6E73&dates=86868B&hide_border=true&border_radius=18" /><img src="https://streak-stats.demolab.com?user=gkmanohar&background=000000&border=2C2C2E&stroke=2C2C2E&ring=2997FF&fire=2997FF&currStreakNum=F5F5F7&sideNums=F5F5F7&currStreakLabel=2997FF&sideLabels=A1A1A6&dates=6E6E73&hide_border=true&border_radius=18" alt="Contribution streak" /></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=F3F5FB&color=0F2A3A&line=9C6500&point=1D7464&area=true&area_color=9C6500&hide_border=true&radius=18" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=0B1C35&color=EEF3EF&line=F6C25B&point=8FDCC8&area=true&area_color=F6C25B&hide_border=true&radius=18" alt="Contribution graph for the last month" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=F5F5F7&color=1D1D1F&line=0071E3&point=1D1D1F&area=true&area_color=0071E3&hide_border=true&radius=18" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gkmanohar&bg_color=000000&color=F5F5F7&line=2997FF&point=F5F5F7&area=true&area_color=2997FF&hide_border=true&radius=18" alt="Contribution graph for the last month" /></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gkmanohar/gkmanohar/output/snake-light.svg" /><img width="100%" src="https://raw.githubusercontent.com/gkmanohar/gkmanohar/output/snake.svg" alt="A snake eating my contribution grid" /></picture>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=gkmanohar&color=0F2A3A&style=flat-square&label=Profile+views" alt="Profile views" /></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=gkmanohar&color=1D1D1F&style=flat-square&label=Profile+views" alt="Profile views" /></p>
 
-<sub>The images in this profile are built by <code>scripts/build.py</code>. Fonts: Bricolage Grotesque and Instrument Sans, under the SIL Open Font License.</sub>
+<sub>The images in this profile are built by <code>scripts/build.py</code>. Font: Inter, under the SIL Open Font License.</sub>
