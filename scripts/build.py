@@ -30,6 +30,21 @@ PAPER = "#EEF3EF"    # main text
 MUTED = "#9DB4BC"    # secondary text
 ROSE = "#FF8A7A"     # failures, alerts
 
+THEMES = {
+    "dark": dict(SEA=SEA, DEEP=DEEP, CONTOUR=CONTOUR, SAFFRON=SAFFRON, GLASS=GLASS,
+                 PAPER=PAPER, MUTED=MUTED, ROSE=ROSE, EDGE="#3F6E7B", SUFFIX=""),
+    # Light theme: map paper with darker ink so small text keeps its contrast.
+    "light": dict(SEA="#EEF4F2", DEEP="#FFFFFF", CONTOUR="#C5D8D5", SAFFRON="#9C6500",
+                  GLASS="#1D7464", PAPER="#0F2A3A", MUTED="#4A6470", ROSE="#B83A28",
+                  EDGE="#9DB8B6", SUFFIX="-light"),
+}
+EDGE, SUFFIX = "#3F6E7B", ""
+
+
+def set_theme(name):
+    globals().update(THEMES[name])
+
+
 FACES = {
     "display": ("Bricolage", 800, "bricolage-grotesque-latin-800-normal.woff2"),
     "title": ("Bricolage", 700, "bricolage-grotesque-latin-700-normal.woff2"),
@@ -114,6 +129,7 @@ class Svg:
             f"<style>{css}</style>" + "".join(self.parts) + "</svg>"
         )
         OUT.mkdir(exist_ok=True)
+        name = name.replace(".svg", f"{SUFFIX}.svg")
         (OUT / name).write_text(svg)
         print(f"{name}: {len(svg) // 1024} KB")
 
@@ -296,7 +312,7 @@ def m_atlas(s):
              ("models.py", "utils.py", True), ("forms.py", "utils.py", False)]
     for a, b, hot in edges:
         (x1, y1), (x2, y2) = files[a], files[b]
-        col, w = (SAFFRON, 2.5) if hot else ("#3F6E7B", 1.8)
+        col, w = (SAFFRON, 2.5) if hot else (EDGE, 1.8)
         s.add(f'<line x1="{x1 + 45}" y1="{y1 + 15}" x2="{x2 + 45}" y2="{y2 + 15}" stroke="{col}" stroke-width="{w}"/>')
     for name, (x, y) in files.items():
         hot = name in ("views.py", "models.py", "utils.py")
@@ -373,7 +389,7 @@ def stack():
     s.save("stack.svg")
 
 
-if __name__ == "__main__":
+def build_all():
     hero()
     card("card-hindsight.svg", "Hindsight Board", "Hack with Hyderabad 4.0",
          "An agent that remembers every company decision and how it turned out. It recalls the assumptions that failed and forecasts the real duration of new work.",
@@ -388,3 +404,9 @@ if __name__ == "__main__":
          "IoT sensors watch cold storage, a blockchain records each step from farm to market, and ML predicts spoilage before it happens.",
          ["React", "Node.js", "MongoDB", "Solidity"], m_agri)
     stack()
+
+
+if __name__ == "__main__":
+    for theme in THEMES:
+        set_theme(theme)
+        build_all()
